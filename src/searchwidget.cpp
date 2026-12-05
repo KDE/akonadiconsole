@@ -27,6 +27,7 @@
 #include <KSharedConfig>
 #include <QPlainTextEdit>
 #include <QTextBrowser>
+#include <kconfig_version.h>
 
 #include <QLabel>
 #include <QListView>
@@ -118,7 +119,11 @@ SearchWidget::~SearchWidget()
 {
     KConfigGroup config(KSharedConfig::openConfig(), u"SearchWidget"_s);
     config.writeEntry("query", mQueryWidget->toPlainText());
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config.syncNow();
+#else
     config.sync();
+#endif
     closeDataBase();
 }
 

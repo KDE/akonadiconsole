@@ -17,6 +17,7 @@
 #include <KLocalizedString>
 #include <KMessageBox>
 #include <KStandardAction>
+#include <kconfig_version.h>
 
 #include <KSharedConfig>
 
@@ -51,7 +52,11 @@ void MainWindow::closeEvent(QCloseEvent *event)
 {
     KConfigGroup config(KSharedConfig::openConfig(), u"UiState"_s);
     AkonadiConsole::UiStateSaver::saveState(this, config);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    KSharedConfig::openConfig()->syncNow();
+#else
     KSharedConfig::openConfig()->sync();
+#endif
     KXmlGuiWindow::closeEvent(event);
 }
 
