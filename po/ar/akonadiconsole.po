@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akonadiconsole\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-27 01:00+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2026-10-31 17:05+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -934,7 +934,7 @@ msgstr "احفظ إلى ملف..."
 msgid "Save to File..."
 msgstr "احفظ إلى ملف..."
 
-#: logging.cpp:139 querydebugger.cpp:366 searchwidget.cpp:160
+#: logging.cpp:139 querydebugger.cpp:366 searchwidget.cpp:165
 #, kde-format
 msgid "Error"
 msgstr "خطأ"
@@ -1095,7 +1095,7 @@ msgstr "أوقِف الخادم"
 msgid "Restart Server"
 msgstr "أعد تشغيل الخادم"
 
-#: mainwindow.cpp:36
+#: mainwindow.cpp:37
 #, kde-format
 msgid ""
 "<p>Akonadi Console is purely a development tool. It allows you to view and "
@@ -1178,7 +1178,7 @@ msgstr "اجلب المعرّف فقط"
 msgid "Ignore Retrieval Error"
 msgstr "تجاهل خطأ الاسترجاع"
 
-#: monitorswidget.cpp:129 notificationmonitor.cpp:135 searchwidget.cpp:205
+#: monitorswidget.cpp:129 notificationmonitor.cpp:135 searchwidget.cpp:210
 #, kde-format
 msgid "Values"
 msgstr "القيم"
@@ -1954,78 +1954,78 @@ msgstr "تسمية نصية"
 msgid "Results:"
 msgstr "النتائج:"
 
-#: searchwidget.cpp:50
+#: searchwidget.cpp:51
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Search store:"
 msgstr "مخزن البحث:"
 
-#: searchwidget.cpp:55
+#: searchwidget.cpp:56
 #, kde-format
 msgctxt "@action:button"
 msgid "Search"
 msgstr "ابحث"
 
-#: searchwidget.cpp:63
+#: searchwidget.cpp:64
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Search query:"
 msgstr "استعلام البحث:"
 
-#: searchwidget.cpp:72
+#: searchwidget.cpp:73
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Results (Documents):"
 msgstr "النتائج (المستندات):"
 
-#: searchwidget.cpp:82
+#: searchwidget.cpp:83
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Document:"
 msgstr "المستند:"
 
-#: searchwidget.cpp:92
+#: searchwidget.cpp:93
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Item:"
 msgstr "العنصر:"
 
-#: searchwidget.cpp:154
+#: searchwidget.cpp:159
 #, kde-format
 msgid "Xapian error"
 msgstr "خطأ Xapian"
 
-#: searchwidget.cpp:160
+#: searchwidget.cpp:165
 #, kde-format
 msgid "No Xapian database is opened"
 msgstr "لم تُفتح أي قاعدة بيانات Xapian"
 
-#: searchwidget.cpp:171
+#: searchwidget.cpp:176
 #, kde-format
 msgid "Search"
 msgstr "ابحث"
 
-#: searchwidget.cpp:171
+#: searchwidget.cpp:176
 #, kde-format
 msgid "No element found."
 msgstr "لم يعثر على أي عنصر."
 
-#: searchwidget.cpp:197
+#: searchwidget.cpp:202
 #, kde-format
 msgid "Term/Value"
 msgstr "المصطلح/القيمة"
 
-#: searchwidget.cpp:197
+#: searchwidget.cpp:202
 #, kde-format
 msgid "WDF/Slot"
 msgstr "WDF/الخانة"
 
-#: searchwidget.cpp:199
+#: searchwidget.cpp:204
 #, kde-format
 msgid "Terms"
 msgstr "المصطلحات"
 
-#: searchwidget.cpp:226
+#: searchwidget.cpp:231
 #, kde-format
 msgid "Error on fetching item"
 msgstr "خطأ في جلب العنصر"

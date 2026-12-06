@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: akonadiconsole\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-27 01:00+0000\n"
+"POT-Creation-Date: 2026-12-06 01:07+0000\n"
 "PO-Revision-Date: 2026-10-27 10:13+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -933,7 +933,7 @@ msgstr "Desa a un fitxer..."
 msgid "Save to File..."
 msgstr "Desa a un fitxer..."
 
-#: logging.cpp:139 querydebugger.cpp:366 searchwidget.cpp:160
+#: logging.cpp:139 querydebugger.cpp:366 searchwidget.cpp:165
 #, kde-format
 msgid "Error"
 msgstr "Error"
@@ -1094,7 +1094,7 @@ msgstr "Atura el servidor"
 msgid "Restart Server"
 msgstr "Reinicia el servidor"
 
-#: mainwindow.cpp:36
+#: mainwindow.cpp:37
 #, kde-format
 msgid ""
 "<p>Akonadi Console is purely a development tool. It allows you to view and "
@@ -1178,7 +1178,7 @@ msgstr "Recupera només l'ID"
 msgid "Ignore Retrieval Error"
 msgstr "Ignora l'error de recuperació"
 
-#: monitorswidget.cpp:129 notificationmonitor.cpp:135 searchwidget.cpp:205
+#: monitorswidget.cpp:129 notificationmonitor.cpp:135 searchwidget.cpp:210
 #, kde-format
 msgid "Values"
 msgstr "Valors"
@@ -1954,78 +1954,78 @@ msgstr "EtiquetaDeText"
 msgid "Results:"
 msgstr "Resultats:"
 
-#: searchwidget.cpp:50
+#: searchwidget.cpp:51
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Search store:"
 msgstr "Emmagatzematge de cerca:"
 
-#: searchwidget.cpp:55
+#: searchwidget.cpp:56
 #, kde-format
 msgctxt "@action:button"
 msgid "Search"
 msgstr "Cerca"
 
-#: searchwidget.cpp:63
+#: searchwidget.cpp:64
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Search query:"
 msgstr "Consulta de cerca:"
 
-#: searchwidget.cpp:72
+#: searchwidget.cpp:73
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Results (Documents):"
 msgstr "Resultats (documents):"
 
-#: searchwidget.cpp:82
+#: searchwidget.cpp:83
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Document:"
 msgstr "Document:"
 
-#: searchwidget.cpp:92
+#: searchwidget.cpp:93
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Item:"
 msgstr "Element:"
 
-#: searchwidget.cpp:154
+#: searchwidget.cpp:159
 #, kde-format
 msgid "Xapian error"
 msgstr "Error de Xapian"
 
-#: searchwidget.cpp:160
+#: searchwidget.cpp:165
 #, kde-format
 msgid "No Xapian database is opened"
 msgstr "No hi ha cap base de dades Xapian oberta"
 
-#: searchwidget.cpp:171
+#: searchwidget.cpp:176
 #, kde-format
 msgid "Search"
 msgstr "Cerca"
 
-#: searchwidget.cpp:171
+#: searchwidget.cpp:176
 #, kde-format
 msgid "No element found."
 msgstr "No s'ha trobat cap element."
 
-#: searchwidget.cpp:197
+#: searchwidget.cpp:202
 #, kde-format
 msgid "Term/Value"
 msgstr "Terme/valor"
 
-#: searchwidget.cpp:197
+#: searchwidget.cpp:202
 #, kde-format
 msgid "WDF/Slot"
 msgstr "WDF/sòcol"
 
-#: searchwidget.cpp:199
+#: searchwidget.cpp:204
 #, kde-format
 msgid "Terms"
 msgstr "Termes"
 
-#: searchwidget.cpp:226
+#: searchwidget.cpp:231
 #, kde-format
 msgid "Error on fetching item"
 msgstr "Error en recuperar un element"
