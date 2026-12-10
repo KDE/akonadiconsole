@@ -20,10 +20,6 @@ macro(add_unittest _source)
         Qt::Test
         KF6::I18n
         Qt::Widgets
-        KF6::ConfigCore
-        KF6::WidgetsAddons
-        KF6::ItemViews
-        KF6::Completion
         libakonadiconsole
     )
 endmacro()

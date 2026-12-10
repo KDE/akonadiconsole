@@ -162,7 +162,6 @@ target_link_libraries(
     KF6::CalendarCore
     Qt::Sql
     KF6::Completion
-    KF6::ItemViews
     KF6::TextWidgets
     KF6::XmlGui
     KPim6::Libkdepim
