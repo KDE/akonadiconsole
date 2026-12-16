@@ -90,6 +90,9 @@
      <property name="text">
       <string>&lt;b&gt;Note: &lt;/b&gt;These values are provided by the corresponding backend and are not intended to be changed by you, so be warned if something breaks when changing them nevertheless!</string>
      </property>
+     <property name="textFormat">
+      <enum>Qt::RichText</enum>
+     </property>
      <property name="wordWrap">
       <bool>true</bool>
      </property>
