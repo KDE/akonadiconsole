@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the akonadiconsole package.
 #
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: akonadiconsole\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:07+0000\n"
-"PO-Revision-Date: 2025-02-18 18:56+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -38,12 +39,12 @@ msgstr "Saglabāt konfigurāciju"
 #, kde-format
 msgctxt "@action:button"
 msgid "Refresh"
-msgstr "Pārlādēt"
+msgstr "Atsvaidzināt"
 
 #: agentconfigdialog.cpp:35
 #, kde-format
 msgid "Apply Configuration"
-msgstr "Pielietot konfigurāciju"
+msgstr "Lietot konfigurāciju"
 
 #: agentconfigdialog.cpp:37
 #, kde-format
@@ -64,7 +65,7 @@ msgstr "Konfigurēt lokāli..."
 #: agentwidget.cpp:98
 #, kde-format
 msgid "Configure Remotely..."
-msgstr "Konfigurēt attālināti..."
+msgstr "Konfigurēt attāli..."
 
 #. i18n: ectx: property (text), widget (QPushButton, syncButton)
 #: agentwidget.cpp:104 agentwidget.ui:266
@@ -115,12 +116,12 @@ msgstr "Resursu uzdevumu saraksts"
 #, kde-format
 msgctxt "@title:window"
 msgid "Change Notification Log"
-msgstr "Mainīt paziņojumu žurnālu"
+msgstr "Izmaiņu paziņojumu žurnāls"
 
 #: agentwidget.cpp:353
 #, kde-format
 msgid "Cloning agent failed: %1."
-msgstr "Klonēšanas aģents nenostrādāja: %1."
+msgstr "Aģenta klonēšana neizdevās: %1."
 
 #: agentwidget.cpp:416
 #, kde-format
@@ -130,7 +131,7 @@ msgstr "Tiešsaistē"
 #: agentwidget.cpp:416
 #, kde-format
 msgid "Offline"
-msgstr "Nesaistē"
+msgstr "Bezsaistē"
 
 #: agentwidget.cpp:420
 #, kde-format
@@ -145,7 +146,7 @@ msgstr "Darbojas (%1 %)"
 #: agentwidget.cpp:426
 #, kde-format
 msgid "Broken"
-msgstr "Nefunkcionējošs"
+msgstr "Bojāts"
 
 #: agentwidget.cpp:429
 #, kde-format
@@ -182,7 +183,7 @@ msgstr "Pārstartēt aģentu"
 #: agentwidget.cpp:459
 #, kde-format
 msgid "Toggle Online/Offline"
-msgstr "Pārslēgt tiešsaistē/nesaistē"
+msgstr "Pārslēgt tiešsaisti/bezsaisti"
 
 #: agentwidget.cpp:460
 #, kde-format
@@ -247,7 +248,7 @@ msgstr "MIME tipi:"
 #: agentwidget.ui:196
 #, kde-format
 msgid "Account ID:"
-msgstr ""
+msgstr "Konta ID:"
 
 #. i18n: ectx: property (text), widget (QPushButton, addButton)
 #: agentwidget.ui:238
@@ -351,7 +352,7 @@ msgstr "Kalendārs/uzdevumi"
 #: browserwidget.cpp:238
 #, kde-format
 msgid "Cache only retrieval"
-msgstr "Izgūšana no tikai kešatmiņas"
+msgstr "Izgūšana tikai no kešatmiņas"
 
 #: browserwidget.cpp:470
 #, kde-format
@@ -399,7 +400,7 @@ msgstr "Pievienot apakšbirku"
 #, kde-format
 msgctxt "@title:window"
 msgid "Modify Tag"
-msgstr "Modificēt birku"
+msgstr "Mainīt birku"
 
 #: browserwidget.cpp:615
 #, kde-format
@@ -421,7 +422,7 @@ msgstr "&Saglabāt"
 #: browserwidget_contentview.ui:41
 #, kde-format
 msgid "Payload"
-msgstr "Vērtums"
+msgstr "Saturs"
 
 #. i18n: ectx: property (text), widget (QLabel, unsupportedType)
 #: browserwidget_contentview.ui:81
@@ -468,7 +469,7 @@ msgstr "&Dzēst"
 #: browserwidget_contentview.ui:138
 #, kde-format
 msgid "Raw Payload"
-msgstr "Neapstrādāts vērtums"
+msgstr "Neapstrādāts saturs"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_3)
 #: browserwidget_contentview.ui:155 collectioninternalspage.cpp:15
@@ -585,7 +586,7 @@ msgstr "Izveidot"
 #: notificationmonitor.cpp:425
 #, kde-format
 msgid "Modify"
-msgstr "Modificēt"
+msgstr "Mainīt"
 
 #. i18n: ectx: property (text), widget (QCheckBox, deleteItem)
 #. i18n: ectx: property (text), widget (QCheckBox, deleteCollection)
@@ -620,9 +621,9 @@ msgid ""
 "not intended to be changed by you, so be warned if something breaks when "
 "changing them nevertheless!"
 msgstr ""
-"<b>Piezīme: </b>šīs vērtības nodrošina attiecīgā aizmugursistēma un nav "
-"paredzēts, ka tās maināt jūs, tāpēc brīdinām, ka iespējamam problēmas, kaut "
-"ko no tām mainot pašrocīgi!"
+"<b>Piezīme: </b>šīs vērtības nodrošina attiecīgā aizmugursistēma, un nav "
+"paredzēts, ka jūs tās mainītu, tāpēc ņemiet vērā — ja, tās tomēr mainot, "
+"kaut kas sabojājas, tā ir jūsu atbildība!"
 
 #: collectionattributespage.cpp:39 tagpropertiesdialog.cpp:73
 #, kde-format
@@ -663,7 +664,7 @@ msgstr "Īpašnieks:"
 #: collectioninternalspage.ui:75
 #, kde-format
 msgid "Remote Revision:"
-msgstr "Attāla revīzija:"
+msgstr "Attālā revīzija:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #: collectioninternalspage.ui:88
@@ -688,7 +689,7 @@ msgstr "Programmas:"
 #: dbbrowser.ui:28
 #, kde-format
 msgid "Refresh"
-msgstr "Pārlādēt"
+msgstr "Atsvaidzināt"
 
 #: dbconsole.cpp:82
 #, kde-format
@@ -732,25 +733,25 @@ msgstr "Notīrīt informācijas skatu"
 #, kde-format
 msgctxt "@action:button"
 msgid "Clear Filtered Messages"
-msgstr "Notīrīt filtrētās vēstules"
+msgstr "Notīrīt filtrētos ziņojumus"
 
 #: debugwidget.cpp:67
 #, kde-format
 msgctxt "@action:button"
 msgid "Clear All Messages"
-msgstr "Notīrīt visas vēstules"
+msgstr "Notīrīt visus ziņojumus"
 
 #: debugwidget.cpp:68
 #, kde-format
 msgctxt "@action:button"
 msgid "Save Filtered Messages ..."
-msgstr "Saglabāt filtrētās vēstules..."
+msgstr "Saglabāt filtrētos ziņojumus..."
 
 #: debugwidget.cpp:69
 #, kde-format
 msgctxt "@action:button"
 msgid "Save All Messages ..."
-msgstr "Saglabāt visas vēstules..."
+msgstr "Saglabāt visus ziņojumus..."
 
 #: instanceselector.cpp:47
 #, kde-format
@@ -776,8 +777,8 @@ msgid ""
 "There are multiple instances of Akonadi running in the current D-Bus "
 "session. Please select the instance you want to connect to."
 msgstr ""
-"Šīs ir vairākas „Akonadi“ instances, kas ir palaistas pašreizējā „D-Bus“ "
-"sesijā. Atlasiet instanci, pie kuras vēlaties pievienoties."
+"Pašreizējā D-Bus sesijā darbojas vairākas „Akonadi“ instances. Atlasiet "
+"instanci, ar kuru vēlaties savienoties."
 
 #: jobtracker.cpp:28
 #, kde-format
@@ -787,7 +788,7 @@ msgstr "Gaida"
 #: jobtracker.cpp:30
 #, kde-format
 msgid "Running"
-msgstr "Palaists"
+msgstr "Darbojas"
 
 #: jobtracker.cpp:32 querydebugger.cpp:362
 #, kde-format
@@ -903,7 +904,7 @@ msgstr "Atkļūdot"
 #: logging.cpp:64 loggingmodel.cpp:143
 #, kde-format
 msgid "Warning"
-msgstr "Uzmanību"
+msgstr "Brīdinājums"
 
 #: logging.cpp:65 loggingmodel.cpp:145
 #, kde-format
@@ -991,7 +992,7 @@ msgstr "„Akonadi“ pārvaldības un atkļūdošanas konsole"
 #: main.cpp:33
 #, kde-format
 msgid "(c) 2006-2025 the Akonadi developer"
-msgstr "(c) 2006—2025 „Akonadi“ izstrādātāji"
+msgstr "(c) 2006–2025 „Akonadi“ izstrādātāji"
 
 #: main.cpp:37 main.cpp:38
 #, kde-format
@@ -1071,7 +1072,7 @@ msgstr "Monitori"
 #: mainwidget.cpp:67
 #, kde-format
 msgid "Dump to XML..."
-msgstr "Nomest uz XML..."
+msgstr "Izmest XML formātā..."
 
 #: mainwidget.cpp:71
 #, kde-format
@@ -1250,12 +1251,12 @@ msgstr "Vienuma iegūšanas tvērums"
 #: monitorswidget.cpp:151
 #, kde-format
 msgid "Payload Parts"
-msgstr "Vērtuma daļas"
+msgstr "Satura daļas"
 
 #: monitorswidget.cpp:152 notificationmonitor.cpp:489
 #, kde-format
 msgid "Full Payload"
-msgstr "Pilns vērtums"
+msgstr "Pilns saturs"
 
 #: monitorswidget.cpp:154 notificationmonitor.cpp:490
 #, kde-format
@@ -1270,12 +1271,12 @@ msgstr "Tikai kešatmiņa"
 #: monitorswidget.cpp:156
 #, kde-format
 msgid "Check for Cached Payloads Parts Only"
-msgstr "Pārbaudīt tikai kešatmiņas vērtumu daļas"
+msgstr "Pārbaudīt tikai kešatmiņā esošās satura daļas"
 
 #: monitorswidget.cpp:158
 #, kde-format
 msgid "Fetch mtime"
-msgstr "Iegūst „mtime“"
+msgstr "Iegūt „mtime“"
 
 #: monitorswidget.cpp:159 notificationmonitor.cpp:497
 #, kde-format
@@ -1339,12 +1340,12 @@ msgstr "Pārvietot"
 #: notificationmodel.cpp:100 notificationmonitor.cpp:184
 #, kde-format
 msgid "ModifyFlags"
-msgstr "Modificēt karogus"
+msgstr "Mainīt karogus"
 
 #: notificationmodel.cpp:102 notificationmonitor.cpp:187
 #, kde-format
 msgid "ModifyTags"
-msgstr "Modificēt birkas"
+msgstr "Mainīt birkas"
 
 #: notificationmodel.cpp:104 notificationmodel.cpp:134
 #: notificationmodel.cpp:146 notificationmonitor.cpp:190
@@ -1398,7 +1399,7 @@ msgstr "Klausītāji"
 #: notificationmonitor.cpp:60
 #, kde-format
 msgid "Enable notification monitor"
-msgstr "Ieslēgta paziņojumu pārraugu"
+msgstr "Ieslēgt paziņojumu monitoru"
 
 #: notificationmonitor.cpp:142
 #, kde-format
@@ -1601,7 +1602,7 @@ msgstr "Neredzēts"
 #: notificationmonitor.cpp:330
 #, kde-format
 msgid "Search Query"
-msgstr "Meklēt vaicājumu"
+msgstr "Meklēšanas vaicājums"
 
 #: notificationmonitor.cpp:331
 #, kde-format
@@ -1626,7 +1627,7 @@ msgstr "Pārbaudes intervāls"
 #: notificationmonitor.cpp:342
 #, kde-format
 msgid "Cache Timeout"
-msgstr "Kešatmiņās noildze"
+msgstr "Kešatmiņas noildze"
 
 #: notificationmonitor.cpp:343
 #, kde-format
@@ -1646,7 +1647,7 @@ msgstr "Ieslēgts"
 #: notificationmonitor.cpp:350
 #, kde-format
 msgid "DisplayPref"
-msgstr "Parādīt iest."
+msgstr "Rādīš. iest."
 
 #: notificationmonitor.cpp:351
 #, kde-format
@@ -1771,22 +1772,22 @@ msgstr "Tikai kešatmiņa"
 #: notificationmonitor.cpp:488
 #, kde-format
 msgid "Check Cached Payload Parts Only"
-msgstr "Pārbaudīt tikai kešatmiņas vērtumu daļas"
+msgstr "Pārbaudīt tikai kešatmiņā esošās satura daļas"
 
 #: notificationmonitor.cpp:491
 #, kde-format
 msgid "Fetch Size"
-msgstr "Iegūšanas izmērs"
+msgstr "Iegūt izmēru"
 
 #: notificationmonitor.cpp:492
 #, kde-format
 msgid "Fetch MTime"
-msgstr "Iegūšanas „MTime“"
+msgstr "Iegūt „MTime“"
 
 #: notificationmonitor.cpp:493
 #, kde-format
 msgid "Fetch Remote Revision"
-msgstr "Iegūšanas attālā revīzija"
+msgstr "Iegūt attālo revīziju"
 
 #: notificationmonitor.cpp:494
 #, kde-format
@@ -1796,7 +1797,7 @@ msgstr "Ignorēt kļūdas"
 #: notificationmonitor.cpp:495
 #, kde-format
 msgid "Fetch Flags"
-msgstr "Iegūšanas karogi"
+msgstr "Iegūt karogus"
 
 #: notificationmonitor.cpp:496 notificationmonitor.cpp:549
 #, kde-format
@@ -1841,7 +1842,7 @@ msgstr "Vecāks"
 #: notificationmonitor.cpp:537
 #, kde-format
 msgid "None"
-msgstr "Neviens"
+msgstr "Nav"
 
 #: notificationmonitor.cpp:541
 #, kde-format
@@ -1859,8 +1860,7 @@ msgid "Fetch All Attributes"
 msgstr "Iegūt visus atribūtus"
 
 #: notificationmonitor.cpp:564
-#, fuzzy, kde-format
-#| msgid "Error"
+#, kde-format
 msgctxt "@title:window"
 msgid "Error"
 msgstr "Kļūda"
@@ -1873,7 +1873,7 @@ msgstr "Nosaukums / vaicājums"
 #: querydebugger.cpp:360
 #, kde-format
 msgid "Started"
-msgstr "Palaists"
+msgstr "Sākts"
 
 #: querydebugger.cpp:364
 #, kde-format
@@ -1893,7 +1893,7 @@ msgstr "Ilgums [ms]"
 #: querydebugger.cpp:555
 #, kde-format
 msgid "Calls"
-msgstr "Zvani"
+msgstr "Izsaukumi"
 
 #: querydebugger.cpp:557
 #, kde-format
@@ -1958,7 +1958,7 @@ msgstr "Rezultāti:"
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Search store:"
-msgstr "Meklēšanas veikals:"
+msgstr "Meklēšanas krātuve:"
 
 #: searchwidget.cpp:56
 #, kde-format
@@ -2008,12 +2008,12 @@ msgstr "Meklēt"
 #: searchwidget.cpp:176
 #, kde-format
 msgid "No element found."
-msgstr "Nav atrastu elementu."
+msgstr "Neviens elements nav atrasts."
 
 #: searchwidget.cpp:202
 #, kde-format
 msgid "Term/Value"
-msgstr "Termiņš/vērtība"
+msgstr "Termins/vērtība"
 
 #: searchwidget.cpp:202
 #, kde-format
@@ -2023,7 +2023,7 @@ msgstr "WDF/vieta"
 #: searchwidget.cpp:204
 #, kde-format
 msgid "Terms"
-msgstr "Termiņi"
+msgstr "Termini"
 
 #: searchwidget.cpp:231
 #, kde-format
@@ -2034,7 +2034,7 @@ msgstr "Kļūda, iegūstot vienumu"
 #: tagpropertiesdialog.ui:21
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #. i18n: ectx: property (text), widget (QLabel, parentIdLabelBuddy)
 #: tagpropertiesdialog.ui:51
