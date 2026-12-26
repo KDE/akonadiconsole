@@ -6,9 +6,9 @@
 
 #pragma once
 
-#include <ui_browserwidget_contentview.h>
+#include "ui_browserwidget_contentview.h"
 
-#include <ui_browserwidget_itemview.h>
+#include "ui_browserwidget_itemview.h"
 
 #include <Akonadi/Collection>
 #include <Akonadi/ETMViewStateSaver>
