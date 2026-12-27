@@ -204,6 +204,16 @@ file(GLOB ICONS_SRCS "${CMAKE_CURRENT_SOURCE_DIR}/icons/*-apps-akonadiconsole.pn
 ecm_add_app_icon(akonadiconsole_SRCS ICONS ${ICONS_SRCS})
 
 add_executable(akonadiconsole ${akonadiconsole_SRCS})
+if(APPLE)
+    set_target_properties(
+        akonadiconsole
+        PROPERTIES
+            MACOSX_BUNDLE_BUNDLE_NAME
+                "Akonadi Console"
+            MACOSX_BUNDLE_GUI_IDENTIFIER
+                "org.kde.akonadiconsole"
+    )
+endif()
 
 target_link_libraries(
     akonadiconsole
